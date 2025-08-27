@@ -1,0 +1,62 @@
+html{
+    height:100%;
+    width:100%;
+}
+
+body{
+  background-image: url(bfe5cbeea472bf0fd72d27615efe45cd1d1fd394.jpeg );
+  height:100vh;
+  background-size: cover;
+  background-position: center;
+}
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.topnav{
+    overflow: hidden;
+    background-color: black;
+}
+.topnav a{
+  float: left;
+  color: rgb(157, 157, 217); 
+  text-align: center; 
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+.topnav a:hover{
+  background-color: pink;
+  color: rgb(207, 0, 0);
+}
+.topnav a.active{
+    background-color:rgb(90, 0, 245) ;
+    color:rgb(5, 5, 5)
+}
+.All{
+  margin-top: 50px;
+  height: 100px;
+  background-color: black;
+  padding: 30px;
+  color: rgb(94, 126, 126);
+}
+mark{
+  background-color: rgb(167, 116, 152);
+}
+img{
+  height:200px;
+  width:200px;
+}
+p{
+  color: azure;
+}
+h2{
+  background-color:rgba(103, 71, 136, 0.786);
+  color: azure;
+
+}
+h3{
+   background-color:rgba(196, 224, 185, 0.786);
+   color: azure;
+}
+
